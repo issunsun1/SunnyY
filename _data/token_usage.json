@@ -1,56 +1,56 @@
 {
- "generated_at": "2026-09-13 19:57 CST",
+ "generated_at": "2026-12-27 16:55 CST",
  "timezone": "CST",
  "window_days": 365,
- "start_date": "2025-09-14",
- "end_date": "2026-09-13",
+ "start_date": "2025-12-28",
+ "end_date": "2026-12-27",
  "first_activity": "2026-01-09",
- "last_activity": "2026-09-13",
+ "last_activity": "2026-12-27",
  "has_data": true,
  "totals": {
-  "total": 1851322949,
-  "compact": "1.9B",
-  "window_total": 1851322949,
-  "window_compact": "1.9B",
-  "turns": 11535,
-  "active_days": 131,
-  "sessions": 432,
-  "daily_average": 14132236,
-  "daily_average_compact": "14.1M"
+  "total": 3201019742,
+  "compact": "3.2B",
+  "window_total": 3201019742,
+  "window_compact": "3.2B",
+  "turns": 2880,
+  "active_days": 190,
+  "sessions": 697,
+  "daily_average": 16847472,
+  "daily_average_compact": "16.8M"
  },
  "busiest": {
-  "date": "2026-08-09",
-  "total": 189567580,
-  "compact": "190M"
+  "date": "2026-09-27",
+  "total": 142580965,
+  "compact": "143M"
  },
  "streak": {
   "longest": 25,
   "current": 2
  },
  "indexed": {
-  "sessions": 193,
-  "total": 856519890,
-  "compact": "857M",
-  "split_sessions": 24
+  "sessions": 639,
+  "total": 2618514483,
+  "compact": "2.6B",
+  "split_sessions": 66
  },
  "remote": {
-  "claude_sessions": 10,
+  "claude_sessions": 19,
   "claude_counted": 0,
   "claude_tokens": 0,
-  "codex_threads": 278,
-  "codex_cloud_threads": 178,
-  "codex_ssh_threads": 100,
+  "codex_threads": 143,
+  "codex_cloud_threads": 22,
+  "codex_ssh_threads": 121,
   "codex_counted": 0,
   "codex_tokens": 0,
   "counted": 0,
-  "untracked": 288,
+  "untracked": 162,
   "complete": false
  },
  "thresholds": [
-  2546168,
-  7206900,
-  19220940,
-  189567580
+  1621446,
+  8047623,
+  23527915,
+  142580965
  ],
  "weekday_labels": [
   "Sun",
@@ -62,801 +62,6 @@
   "Sat"
  ],
  "weeks": [
-  {
-   "days": [
-    {
-     "date": "2025-09-14",
-     "label": "Sep 14, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-15",
-     "label": "Sep 15, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-16",
-     "label": "Sep 16, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-17",
-     "label": "Sep 17, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-18",
-     "label": "Sep 18, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-19",
-     "label": "Sep 19, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-20",
-     "label": "Sep 20, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-09-21",
-     "label": "Sep 21, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-22",
-     "label": "Sep 22, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-23",
-     "label": "Sep 23, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-24",
-     "label": "Sep 24, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-25",
-     "label": "Sep 25, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-26",
-     "label": "Sep 26, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-27",
-     "label": "Sep 27, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-09-28",
-     "label": "Sep 28, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-29",
-     "label": "Sep 29, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-09-30",
-     "label": "Sep 30, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-01",
-     "label": "Oct 1, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-02",
-     "label": "Oct 2, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-03",
-     "label": "Oct 3, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-04",
-     "label": "Oct 4, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-10-05",
-     "label": "Oct 5, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-06",
-     "label": "Oct 6, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-07",
-     "label": "Oct 7, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-08",
-     "label": "Oct 8, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-09",
-     "label": "Oct 9, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-10",
-     "label": "Oct 10, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-11",
-     "label": "Oct 11, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-10-12",
-     "label": "Oct 12, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-13",
-     "label": "Oct 13, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-14",
-     "label": "Oct 14, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-15",
-     "label": "Oct 15, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-16",
-     "label": "Oct 16, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-17",
-     "label": "Oct 17, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-18",
-     "label": "Oct 18, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-10-19",
-     "label": "Oct 19, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-20",
-     "label": "Oct 20, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-21",
-     "label": "Oct 21, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-22",
-     "label": "Oct 22, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-23",
-     "label": "Oct 23, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-24",
-     "label": "Oct 24, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-25",
-     "label": "Oct 25, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-10-26",
-     "label": "Oct 26, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-27",
-     "label": "Oct 27, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-28",
-     "label": "Oct 28, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-29",
-     "label": "Oct 29, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-30",
-     "label": "Oct 30, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-10-31",
-     "label": "Oct 31, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-01",
-     "label": "Nov 1, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-11-02",
-     "label": "Nov 2, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-03",
-     "label": "Nov 3, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-04",
-     "label": "Nov 4, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-05",
-     "label": "Nov 5, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-06",
-     "label": "Nov 6, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-07",
-     "label": "Nov 7, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-08",
-     "label": "Nov 8, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-11-09",
-     "label": "Nov 9, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-10",
-     "label": "Nov 10, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-11",
-     "label": "Nov 11, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-12",
-     "label": "Nov 12, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-13",
-     "label": "Nov 13, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-14",
-     "label": "Nov 14, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-15",
-     "label": "Nov 15, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-11-16",
-     "label": "Nov 16, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-17",
-     "label": "Nov 17, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-18",
-     "label": "Nov 18, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-19",
-     "label": "Nov 19, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-20",
-     "label": "Nov 20, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-21",
-     "label": "Nov 21, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-22",
-     "label": "Nov 22, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-11-23",
-     "label": "Nov 23, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-24",
-     "label": "Nov 24, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-25",
-     "label": "Nov 25, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-26",
-     "label": "Nov 26, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-27",
-     "label": "Nov 27, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-28",
-     "label": "Nov 28, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-11-29",
-     "label": "Nov 29, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-11-30",
-     "label": "Nov 30, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-01",
-     "label": "Dec 1, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-02",
-     "label": "Dec 2, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-03",
-     "label": "Dec 3, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-04",
-     "label": "Dec 4, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-05",
-     "label": "Dec 5, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-06",
-     "label": "Dec 6, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-12-07",
-     "label": "Dec 7, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-08",
-     "label": "Dec 8, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-09",
-     "label": "Dec 9, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-10",
-     "label": "Dec 10, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-11",
-     "label": "Dec 11, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-12",
-     "label": "Dec 12, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-13",
-     "label": "Dec 13, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-12-14",
-     "label": "Dec 14, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-15",
-     "label": "Dec 15, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-16",
-     "label": "Dec 16, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-17",
-     "label": "Dec 17, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-18",
-     "label": "Dec 18, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-19",
-     "label": "Dec 19, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-20",
-     "label": "Dec 20, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
-  {
-   "days": [
-    {
-     "date": "2025-12-21",
-     "label": "Dec 21, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-22",
-     "label": "Dec 22, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-23",
-     "label": "Dec 23, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-24",
-     "label": "Dec 24, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-25",
-     "label": "Dec 25, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-26",
-     "label": "Dec 26, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    },
-    {
-     "date": "2025-12-27",
-     "label": "Dec 27, 2025",
-     "total": 0,
-     "compact": "0",
-     "level": 0
-    }
-   ]
-  },
   {
    "days": [
     {
@@ -1005,7 +210,7 @@
      "label": "Jan 16, 2026",
      "total": 19661772,
      "compact": "19.7M",
-     "level": 4
+     "level": 3
     },
     {
      "date": "2026-01-17",
@@ -1063,8 +268,8 @@
     {
      "date": "2026-01-24",
      "label": "Jan 24, 2026",
-     "total": 31144647,
-     "compact": "31.1M",
+     "total": 34025807,
+     "compact": "34.0M",
      "level": 4
     }
    ]
@@ -1074,8 +279,8 @@
     {
      "date": "2026-01-25",
      "label": "Jan 25, 2026",
-     "total": 33106372,
-     "compact": "33.1M",
+     "total": 30225212,
+     "compact": "30.2M",
      "level": 4
     },
     {
@@ -1083,7 +288,7 @@
      "label": "Jan 26, 2026",
      "total": 8047623,
      "compact": "8.0M",
-     "level": 3
+     "level": 2
     },
     {
      "date": "2026-01-27",
@@ -1339,8 +544,8 @@
     {
      "date": "2026-03-01",
      "label": "Mar 1, 2026",
-     "total": 26949153,
-     "compact": "26.9M",
+     "total": 27336566,
+     "compact": "27.3M",
      "level": 4
     },
     {
@@ -1353,22 +558,22 @@
     {
      "date": "2026-03-03",
      "label": "Mar 3, 2026",
-     "total": 3216918,
-     "compact": "3.2M",
+     "total": 2829505,
+     "compact": "2.8M",
      "level": 2
     },
     {
      "date": "2026-03-04",
      "label": "Mar 4, 2026",
-     "total": 44139817,
-     "compact": "44.1M",
+     "total": 34542671,
+     "compact": "34.5M",
      "level": 4
     },
     {
      "date": "2026-03-05",
      "label": "Mar 5, 2026",
-     "total": 25395347,
-     "compact": "25.4M",
+     "total": 34992493,
+     "compact": "35.0M",
      "level": 4
     },
     {
@@ -1394,7 +599,7 @@
      "label": "Mar 8, 2026",
      "total": 23527915,
      "compact": "23.5M",
-     "level": 4
+     "level": 3
     },
     {
      "date": "2026-03-09",
@@ -1459,16 +664,16 @@
     {
      "date": "2026-03-17",
      "label": "Mar 17, 2026",
-     "total": 19331890,
-     "compact": "19.3M",
+     "total": 24473029,
+     "compact": "24.5M",
      "level": 4
     },
     {
      "date": "2026-03-18",
      "label": "Mar 18, 2026",
-     "total": 6947382,
-     "compact": "6.9M",
-     "level": 2
+     "total": 417657,
+     "compact": "418K",
+     "level": 1
     },
     {
      "date": "2026-03-19",
@@ -1480,8 +685,8 @@
     {
      "date": "2026-03-20",
      "label": "Mar 20, 2026",
-     "total": 31611363,
-     "compact": "31.6M",
+     "total": 32999949,
+     "compact": "33.0M",
      "level": 4
     },
     {
@@ -1521,7 +726,7 @@
      "label": "Mar 25, 2026",
      "total": 20740796,
      "compact": "20.7M",
-     "level": 4
+     "level": 3
     },
     {
      "date": "2026-03-26",
@@ -1542,7 +747,7 @@
      "label": "Mar 28, 2026",
      "total": 7951407,
      "compact": "8.0M",
-     "level": 3
+     "level": 2
     }
    ]
   },
@@ -1572,9 +777,9 @@
     {
      "date": "2026-04-01",
      "label": "Apr 1, 2026",
-     "total": 20226448,
-     "compact": "20.2M",
-     "level": 4
+     "total": 15204320,
+     "compact": "15.2M",
+     "level": 3
     },
     {
      "date": "2026-04-02",
@@ -1604,8 +809,8 @@
     {
      "date": "2026-04-05",
      "label": "Apr 5, 2026",
-     "total": 24263109,
-     "compact": "24.3M",
+     "total": 29285237,
+     "compact": "29.3M",
      "level": 4
     },
     {
@@ -1646,9 +851,9 @@
     {
      "date": "2026-04-11",
      "label": "Apr 11, 2026",
-     "total": 20773023,
+     "total": 20843038,
      "compact": "20.8M",
-     "level": 4
+     "level": 3
     }
    ]
   },
@@ -1657,7 +862,7 @@
     {
      "date": "2026-04-12",
      "label": "Apr 12, 2026",
-     "total": 19220940,
+     "total": 19150925,
      "compact": "19.2M",
      "level": 3
     },
@@ -1726,7 +931,7 @@
      "label": "Apr 21, 2026",
      "total": 2306810,
      "compact": "2.3M",
-     "level": 1
+     "level": 2
     },
     {
      "date": "2026-04-22",
@@ -1777,8 +982,8 @@
     {
      "date": "2026-04-28",
      "label": "Apr 28, 2026",
-     "total": 1870472,
-     "compact": "1.9M",
+     "total": 1402983,
+     "compact": "1.4M",
      "level": 1
     },
     {
@@ -1922,8 +1127,8 @@
     {
      "date": "2026-05-17",
      "label": "May 17, 2026",
-     "total": 1153957,
-     "compact": "1.2M",
+     "total": 1621446,
+     "compact": "1.6M",
      "level": 1
     },
     {
@@ -1982,16 +1187,16 @@
     {
      "date": "2026-05-25",
      "label": "May 25, 2026",
-     "total": 10121714,
-     "compact": "10.1M",
-     "level": 3
+     "total": 6017860,
+     "compact": "6.0M",
+     "level": 2
     },
     {
      "date": "2026-05-26",
      "label": "May 26, 2026",
-     "total": 535872,
-     "compact": "536K",
-     "level": 1
+     "total": 0,
+     "compact": "0",
+     "level": 0
     },
     {
      "date": "2026-05-27",
@@ -2010,15 +1215,15 @@
     {
      "date": "2026-05-29",
      "label": "May 29, 2026",
-     "total": 16841106,
-     "compact": "16.8M",
-     "level": 3
+     "total": 27347645,
+     "compact": "27.3M",
+     "level": 4
     },
     {
      "date": "2026-05-30",
      "label": "May 30, 2026",
-     "total": 6706985,
-     "compact": "6.7M",
+     "total": 1636796,
+     "compact": "1.6M",
      "level": 2
     }
    ]
@@ -2028,36 +1233,36 @@
     {
      "date": "2026-05-31",
      "label": "May 31, 2026",
-     "total": 2433095,
-     "compact": "2.4M",
-     "level": 1
+     "total": 0,
+     "compact": "0",
+     "level": 0
     },
     {
      "date": "2026-06-01",
      "label": "Jun 1, 2026",
-     "total": 2649313,
-     "compact": "2.6M",
+     "total": 3657372,
+     "compact": "3.7M",
      "level": 2
     },
     {
      "date": "2026-06-02",
      "label": "Jun 2, 2026",
-     "total": 11283480,
-     "compact": "11.3M",
-     "level": 3
+     "total": 1907848,
+     "compact": "1.9M",
+     "level": 2
     },
     {
      "date": "2026-06-03",
      "label": "Jun 3, 2026",
-     "total": 7161001,
+     "total": 7155348,
      "compact": "7.2M",
      "level": 2
     },
     {
      "date": "2026-06-04",
      "label": "Jun 4, 2026",
-     "total": 8590224,
-     "compact": "8.6M",
+     "total": 19605181,
+     "compact": "19.6M",
      "level": 3
     },
     {
@@ -2070,8 +1275,8 @@
     {
      "date": "2026-06-06",
      "label": "Jun 6, 2026",
-     "total": 67632203,
-     "compact": "67.6M",
+     "total": 66626943,
+     "compact": "66.6M",
      "level": 4
     }
    ]
@@ -2169,9 +1374,9 @@
     {
      "date": "2026-06-19",
      "label": "Jun 19, 2026",
-     "total": 2477446,
-     "compact": "2.5M",
-     "level": 1
+     "total": 0,
+     "compact": "0",
+     "level": 0
     },
     {
      "date": "2026-06-20",
@@ -2215,9 +1420,9 @@
     {
      "date": "2026-06-25",
      "label": "Jun 25, 2026",
-     "total": 751123,
-     "compact": "751K",
-     "level": 1
+     "total": 0,
+     "compact": "0",
+     "level": 0
     },
     {
      "date": "2026-06-26",
@@ -2459,8 +1664,8 @@
     {
      "date": "2026-07-27",
      "label": "Jul 27, 2026",
-     "total": 251743,
-     "compact": "252K",
+     "total": 22488,
+     "compact": "22.5K",
      "level": 1
     },
     {
@@ -2540,15 +1745,15 @@
     {
      "date": "2026-08-07",
      "label": "Aug 7, 2026",
-     "total": 2546168,
-     "compact": "2.5M",
-     "level": 1
+     "total": 0,
+     "compact": "0",
+     "level": 0
     },
     {
      "date": "2026-08-08",
      "label": "Aug 8, 2026",
-     "total": 2736021,
-     "compact": "2.7M",
+     "total": 1968611,
+     "compact": "2.0M",
      "level": 2
     }
    ]
@@ -2558,23 +1763,23 @@
     {
      "date": "2026-08-09",
      "label": "Aug 9, 2026",
-     "total": 189567580,
-     "compact": "190M",
-     "level": 4
+     "total": 158897,
+     "compact": "159K",
+     "level": 1
     },
     {
      "date": "2026-08-10",
      "label": "Aug 10, 2026",
-     "total": 59317933,
-     "compact": "59.3M",
-     "level": 4
+     "total": 146707,
+     "compact": "147K",
+     "level": 1
     },
     {
      "date": "2026-08-11",
      "label": "Aug 11, 2026",
-     "total": 2949765,
-     "compact": "2.9M",
-     "level": 2
+     "total": 0,
+     "compact": "0",
+     "level": 0
     },
     {
      "date": "2026-08-12",
@@ -2593,8 +1798,8 @@
     {
      "date": "2026-08-14",
      "label": "Aug 14, 2026",
-     "total": 8491311,
-     "compact": "8.5M",
+     "total": 19728119,
+     "compact": "19.7M",
      "level": 3
     },
     {
@@ -2653,9 +1858,9 @@
     {
      "date": "2026-08-22",
      "label": "Aug 22, 2026",
-     "total": 16713474,
-     "compact": "16.7M",
-     "level": 3
+     "total": 137955,
+     "compact": "138K",
+     "level": 1
     }
    ]
   },
@@ -2664,8 +1869,8 @@
     {
      "date": "2026-08-23",
      "label": "Aug 23, 2026",
-     "total": 67032645,
-     "compact": "67.0M",
+     "total": 59525404,
+     "compact": "59.5M",
      "level": 4
     },
     {
@@ -2673,13 +1878,13 @@
      "label": "Aug 24, 2026",
      "total": 23375673,
      "compact": "23.4M",
-     "level": 4
+     "level": 3
     },
     {
      "date": "2026-08-25",
      "label": "Aug 25, 2026",
-     "total": 37348544,
-     "compact": "37.3M",
+     "total": 33681746,
+     "compact": "33.7M",
      "level": 4
     },
     {
@@ -2745,9 +1950,9 @@
     {
      "date": "2026-09-03",
      "label": "Sep 3, 2026",
-     "total": 3024314,
-     "compact": "3.0M",
-     "level": 2
+     "total": 1512157,
+     "compact": "1.5M",
+     "level": 1
     },
     {
      "date": "2026-09-04",
@@ -2823,83 +2028,874 @@
     {
      "date": "2026-09-13",
      "label": "Sep 13, 2026",
-     "total": 34364384,
-     "compact": "34.4M",
+     "total": 35874835,
+     "compact": "35.9M",
      "level": 4
+    },
+    {
+     "date": "2026-09-14",
+     "label": "Sep 14, 2026",
+     "total": 775962,
+     "compact": "776K",
+     "level": 1
+    },
+    {
+     "date": "2026-09-15",
+     "label": "Sep 15, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-09-16",
+     "label": "Sep 16, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-09-17",
+     "label": "Sep 17, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-09-18",
+     "label": "Sep 18, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-09-19",
+     "label": "Sep 19, 2026",
+     "total": 1194768,
+     "compact": "1.2M",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-09-20",
+     "label": "Sep 20, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-09-21",
+     "label": "Sep 21, 2026",
+     "total": 17322689,
+     "compact": "17.3M",
+     "level": 3
+    },
+    {
+     "date": "2026-09-22",
+     "label": "Sep 22, 2026",
+     "total": 43907272,
+     "compact": "43.9M",
+     "level": 4
+    },
+    {
+     "date": "2026-09-23",
+     "label": "Sep 23, 2026",
+     "total": 277562,
+     "compact": "278K",
+     "level": 1
+    },
+    {
+     "date": "2026-09-24",
+     "label": "Sep 24, 2026",
+     "total": 15343608,
+     "compact": "15.3M",
+     "level": 3
+    },
+    {
+     "date": "2026-09-25",
+     "label": "Sep 25, 2026",
+     "total": 9546985,
+     "compact": "9.5M",
+     "level": 3
+    },
+    {
+     "date": "2026-09-26",
+     "label": "Sep 26, 2026",
+     "total": 3683130,
+     "compact": "3.7M",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-09-27",
+     "label": "Sep 27, 2026",
+     "total": 142580965,
+     "compact": "143M",
+     "level": 4
+    },
+    {
+     "date": "2026-09-28",
+     "label": "Sep 28, 2026",
+     "total": 86423506,
+     "compact": "86.4M",
+     "level": 4
+    },
+    {
+     "date": "2026-09-29",
+     "label": "Sep 29, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-09-30",
+     "label": "Sep 30, 2026",
+     "total": 1509108,
+     "compact": "1.5M",
+     "level": 1
+    },
+    {
+     "date": "2026-10-01",
+     "label": "Oct 1, 2026",
+     "total": 62663827,
+     "compact": "62.7M",
+     "level": 4
+    },
+    {
+     "date": "2026-10-02",
+     "label": "Oct 2, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-03",
+     "label": "Oct 3, 2026",
+     "total": 22752750,
+     "compact": "22.8M",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-10-04",
+     "label": "Oct 4, 2026",
+     "total": 17334425,
+     "compact": "17.3M",
+     "level": 3
+    },
+    {
+     "date": "2026-10-05",
+     "label": "Oct 5, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-06",
+     "label": "Oct 6, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-07",
+     "label": "Oct 7, 2026",
+     "total": 6879070,
+     "compact": "6.9M",
+     "level": 2
+    },
+    {
+     "date": "2026-10-08",
+     "label": "Oct 8, 2026",
+     "total": 42593723,
+     "compact": "42.6M",
+     "level": 4
+    },
+    {
+     "date": "2026-10-09",
+     "label": "Oct 9, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-10",
+     "label": "Oct 10, 2026",
+     "total": 26287998,
+     "compact": "26.3M",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-10-11",
+     "label": "Oct 11, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-12",
+     "label": "Oct 12, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-13",
+     "label": "Oct 13, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-14",
+     "label": "Oct 14, 2026",
+     "total": 12062028,
+     "compact": "12.1M",
+     "level": 3
+    },
+    {
+     "date": "2026-10-15",
+     "label": "Oct 15, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-16",
+     "label": "Oct 16, 2026",
+     "total": 1160171,
+     "compact": "1.2M",
+     "level": 1
+    },
+    {
+     "date": "2026-10-17",
+     "label": "Oct 17, 2026",
+     "total": 1193382,
+     "compact": "1.2M",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-10-18",
+     "label": "Oct 18, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-19",
+     "label": "Oct 19, 2026",
+     "total": 23348250,
+     "compact": "23.3M",
+     "level": 3
+    },
+    {
+     "date": "2026-10-20",
+     "label": "Oct 20, 2026",
+     "total": 5949883,
+     "compact": "5.9M",
+     "level": 2
+    },
+    {
+     "date": "2026-10-21",
+     "label": "Oct 21, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-22",
+     "label": "Oct 22, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-23",
+     "label": "Oct 23, 2026",
+     "total": 15221106,
+     "compact": "15.2M",
+     "level": 3
+    },
+    {
+     "date": "2026-10-24",
+     "label": "Oct 24, 2026",
+     "total": 100204601,
+     "compact": "100M",
+     "level": 4
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-10-25",
+     "label": "Oct 25, 2026",
+     "total": 133049557,
+     "compact": "133M",
+     "level": 4
+    },
+    {
+     "date": "2026-10-26",
+     "label": "Oct 26, 2026",
+     "total": 113951,
+     "compact": "114K",
+     "level": 1
+    },
+    {
+     "date": "2026-10-27",
+     "label": "Oct 27, 2026",
+     "total": 2390274,
+     "compact": "2.4M",
+     "level": 2
+    },
+    {
+     "date": "2026-10-28",
+     "label": "Oct 28, 2026",
+     "total": 31473343,
+     "compact": "31.5M",
+     "level": 4
+    },
+    {
+     "date": "2026-10-29",
+     "label": "Oct 29, 2026",
+     "total": 23205043,
+     "compact": "23.2M",
+     "level": 3
+    },
+    {
+     "date": "2026-10-30",
+     "label": "Oct 30, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-10-31",
+     "label": "Oct 31, 2026",
+     "total": 1195026,
+     "compact": "1.2M",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-11-01",
+     "label": "Nov 1, 2026",
+     "total": 37091610,
+     "compact": "37.1M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-02",
+     "label": "Nov 2, 2026",
+     "total": 57995039,
+     "compact": "58.0M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-03",
+     "label": "Nov 3, 2026",
+     "total": 1570173,
+     "compact": "1.6M",
+     "level": 1
+    },
+    {
+     "date": "2026-11-04",
+     "label": "Nov 4, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-05",
+     "label": "Nov 5, 2026",
+     "total": 33062081,
+     "compact": "33.1M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-06",
+     "label": "Nov 6, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-07",
+     "label": "Nov 7, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-11-08",
+     "label": "Nov 8, 2026",
+     "total": 24933573,
+     "compact": "24.9M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-09",
+     "label": "Nov 9, 2026",
+     "total": 32809359,
+     "compact": "32.8M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-10",
+     "label": "Nov 10, 2026",
+     "total": 19189308,
+     "compact": "19.2M",
+     "level": 3
+    },
+    {
+     "date": "2026-11-11",
+     "label": "Nov 11, 2026",
+     "total": 41427934,
+     "compact": "41.4M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-12",
+     "label": "Nov 12, 2026",
+     "total": 49663364,
+     "compact": "49.7M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-13",
+     "label": "Nov 13, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-14",
+     "label": "Nov 14, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-11-15",
+     "label": "Nov 15, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-16",
+     "label": "Nov 16, 2026",
+     "total": 64643122,
+     "compact": "64.6M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-17",
+     "label": "Nov 17, 2026",
+     "total": 91222117,
+     "compact": "91.2M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-18",
+     "label": "Nov 18, 2026",
+     "total": 14075834,
+     "compact": "14.1M",
+     "level": 3
+    },
+    {
+     "date": "2026-11-19",
+     "label": "Nov 19, 2026",
+     "total": 82897133,
+     "compact": "82.9M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-20",
+     "label": "Nov 20, 2026",
+     "total": 3567703,
+     "compact": "3.6M",
+     "level": 2
+    },
+    {
+     "date": "2026-11-21",
+     "label": "Nov 21, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-11-22",
+     "label": "Nov 22, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-23",
+     "label": "Nov 23, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-24",
+     "label": "Nov 24, 2026",
+     "total": 44554282,
+     "compact": "44.6M",
+     "level": 4
+    },
+    {
+     "date": "2026-11-25",
+     "label": "Nov 25, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-26",
+     "label": "Nov 26, 2026",
+     "total": 20001840,
+     "compact": "20.0M",
+     "level": 3
+    },
+    {
+     "date": "2026-11-27",
+     "label": "Nov 27, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-11-28",
+     "label": "Nov 28, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-11-29",
+     "label": "Nov 29, 2026",
+     "total": 951278,
+     "compact": "951K",
+     "level": 1
+    },
+    {
+     "date": "2026-11-30",
+     "label": "Nov 30, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-01",
+     "label": "Dec 1, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-02",
+     "label": "Dec 2, 2026",
+     "total": 180663,
+     "compact": "181K",
+     "level": 1
+    },
+    {
+     "date": "2026-12-03",
+     "label": "Dec 3, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-04",
+     "label": "Dec 4, 2026",
+     "total": 2088273,
+     "compact": "2.1M",
+     "level": 2
+    },
+    {
+     "date": "2026-12-05",
+     "label": "Dec 5, 2026",
+     "total": 2088274,
+     "compact": "2.1M",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-12-06",
+     "label": "Dec 6, 2026",
+     "total": 5594794,
+     "compact": "5.6M",
+     "level": 2
+    },
+    {
+     "date": "2026-12-07",
+     "label": "Dec 7, 2026",
+     "total": 155940,
+     "compact": "156K",
+     "level": 1
+    },
+    {
+     "date": "2026-12-08",
+     "label": "Dec 8, 2026",
+     "total": 9838925,
+     "compact": "9.8M",
+     "level": 3
+    },
+    {
+     "date": "2026-12-09",
+     "label": "Dec 9, 2026",
+     "total": 1126928,
+     "compact": "1.1M",
+     "level": 1
+    },
+    {
+     "date": "2026-12-10",
+     "label": "Dec 10, 2026",
+     "total": 1646281,
+     "compact": "1.6M",
+     "level": 2
+    },
+    {
+     "date": "2026-12-11",
+     "label": "Dec 11, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-12",
+     "label": "Dec 12, 2026",
+     "total": 521029,
+     "compact": "521K",
+     "level": 1
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-12-13",
+     "label": "Dec 13, 2026",
+     "total": 49603650,
+     "compact": "49.6M",
+     "level": 4
+    },
+    {
+     "date": "2026-12-14",
+     "label": "Dec 14, 2026",
+     "total": 2655114,
+     "compact": "2.7M",
+     "level": 2
+    },
+    {
+     "date": "2026-12-15",
+     "label": "Dec 15, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-16",
+     "label": "Dec 16, 2026",
+     "total": 26279066,
+     "compact": "26.3M",
+     "level": 4
+    },
+    {
+     "date": "2026-12-17",
+     "label": "Dec 17, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-18",
+     "label": "Dec 18, 2026",
+     "total": 20120859,
+     "compact": "20.1M",
+     "level": 3
+    },
+    {
+     "date": "2026-12-19",
+     "label": "Dec 19, 2026",
+     "total": 17761777,
+     "compact": "17.8M",
+     "level": 3
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-12-20",
+     "label": "Dec 20, 2026",
+     "total": 1325842,
+     "compact": "1.3M",
+     "level": 1
+    },
+    {
+     "date": "2026-12-21",
+     "label": "Dec 21, 2026",
+     "total": 6660676,
+     "compact": "6.7M",
+     "level": 2
+    },
+    {
+     "date": "2026-12-22",
+     "label": "Dec 22, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-23",
+     "label": "Dec 23, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-24",
+     "label": "Dec 24, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-25",
+     "label": "Dec 25, 2026",
+     "total": 0,
+     "compact": "0",
+     "level": 0
+    },
+    {
+     "date": "2026-12-26",
+     "label": "Dec 26, 2026",
+     "total": 5449438,
+     "compact": "5.4M",
+     "level": 2
+    }
+   ]
+  },
+  {
+   "days": [
+    {
+     "date": "2026-12-27",
+     "label": "Dec 27, 2026",
+     "total": 115083,
+     "compact": "115K",
+     "level": 1
     }
    ]
   }
  ],
  "month_labels": [
   {
-   "column": 0,
-   "label": "Sep"
-  },
-  {
-   "column": 3,
-   "label": "Oct"
-  },
-  {
-   "column": 7,
-   "label": "Nov"
-  },
-  {
-   "column": 12,
-   "label": "Dec"
-  },
-  {
-   "column": 16,
+   "column": 1,
    "label": "Jan"
   },
   {
-   "column": 20,
+   "column": 5,
    "label": "Feb"
   },
   {
-   "column": 24,
+   "column": 9,
    "label": "Mar"
   },
   {
-   "column": 29,
+   "column": 14,
    "label": "Apr"
   },
   {
-   "column": 33,
+   "column": 18,
    "label": "May"
   },
   {
-   "column": 38,
+   "column": 23,
    "label": "Jun"
   },
   {
-   "column": 42,
+   "column": 27,
    "label": "Jul"
   },
   {
-   "column": 46,
+   "column": 31,
    "label": "Aug"
   },
   {
-   "column": 51,
+   "column": 36,
    "label": "Sep"
+  },
+  {
+   "column": 40,
+   "label": "Oct"
+  },
+  {
+   "column": 44,
+   "label": "Nov"
+  },
+  {
+   "column": 49,
+   "label": "Dec"
   }
  ],
  "sources": [
   {
    "name": "Claude Code",
-   "total": 32008070,
-   "compact": "32.0M",
-   "turns": 187,
-   "sessions": 2,
-   "share": 1.7
+   "total": 568954220,
+   "compact": "569M",
+   "turns": 2748,
+   "sessions": 50,
+   "share": 17.8
   },
   {
    "name": "Codex",
-   "total": 1819314879,
-   "compact": "1.8B",
-   "turns": 11348,
-   "sessions": 430,
-   "share": 98.3
+   "total": 2632065522,
+   "compact": "2.6B",
+   "turns": 132,
+   "sessions": 647,
+   "share": 82.2
   }
  ]
 }

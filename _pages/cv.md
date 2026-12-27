@@ -12,7 +12,7 @@ redirect_from:
 
 Hi, I'm Sun Yi, a second-year master's student at the School of Artificial Intelligence and Computer Science, Jiangnan University.
 
-My supervisor is Associate Professor Tianyang Xu.
+I am jointly supervised by Associate Professor Tianyang Xu and [Xue-Feng Zhu](https://xuefeng-zhu5.github.io/#contact).
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Tianyang%20Xu-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=bbSNrAgAAAAJ)
 [![Homepage](https://img.shields.io/badge/Homepage-xu--tianyang.github.io-0A66C2?logo=githubpages&logoColor=white)](https://xu-tianyang.github.io/)
 
