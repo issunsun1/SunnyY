@@ -12,9 +12,14 @@ redirect_from:
 
 Hi, I'm Sun Yi, a second-year master's student at the School of Artificial Intelligence and Computer Science, Jiangnan University.
 
-I am jointly supervised by Associate Professor Tianyang Xu and [Xue-Feng Zhu](https://xuefeng-zhu5.github.io/#contact).
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Tianyang%20Xu-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=bbSNrAgAAAAJ)
-[![Homepage](https://img.shields.io/badge/Homepage-xu--tianyang.github.io-0A66C2?logo=githubpages&logoColor=white)](https://xu-tianyang.github.io/)
+I am jointly supervised by the following advisors.
+
+* Associate Professor Tianyang Xu
+  [![Tianyang Xu's homepage](https://img.shields.io/badge/Homepage-xu--tianyang.github.io-0A66C2?logo=githubpages&logoColor=white)](https://xu-tianyang.github.io/)
+  [![Tianyang Xu on Google Scholar](https://img.shields.io/badge/Google%20Scholar-Tianyang%20Xu-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=bbSNrAgAAAAJ)
+* Xue-Feng Zhu
+  [![Xue-Feng Zhu's homepage](https://img.shields.io/badge/Homepage-xuefeng--zhu5.github.io-0A66C2?logo=githubpages&logoColor=white)](https://xuefeng-zhu5.github.io/#contact)
+  [![Xue-Feng Zhu on Google Scholar](https://img.shields.io/badge/Google%20Scholar-Xue--Feng%20Zhu-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=tH4flbMAAAAJ)
 
 I am interested in artificial intelligence and computer science, especially multimodal learning and vision-language understanding. During my graduate studies, I hope to strengthen my research ability, deepen my technical foundation, and keep learning through academic discussion and hands-on experimentation.
 
